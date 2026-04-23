@@ -1,0 +1,116 @@
+﻿@page "/"
+
+<div id="header">
+  <div class="container">
+    <nav>
+
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-text">
+      <p>Sheeesssh</p>
+      <h1>Hi, I'm <span>Jake Vincent Tonacao</span><br>a chill normal person</h1>
+    </div>
+  </div>
+</div>
+
+<div id="about">
+  <div class="container">
+    <div class="row">
+
+      <div class="about-col-1">
+        <img src="images/profilepic.jpg" />
+      </div>
+
+      <div class="about-col-2">
+        <h1 class="sub-title">About me</h1>
+        <p>Hello! My name is Jake Vincent Tonacao, I'm from Malbago, 
+                    Daanbantayan, Cebu, I'm 19 years old, I'm a college student 
+                    from CTU Daanbantayan(Cebu Technological University). I 
+                    like to play a instruments like guitar, drums, piano etc.
+                    I'm also good playing a mobile games like Mobile Legends,
+                    Call of Duty Mobile, Honor of Kings, and many more.</p>
+
+         <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Instruments</span><br>Guitar. Drums, Piano, Bass Guitar</li>
+                            <li><span>Games</span><br>Good at Mobile Legends</li>
+                            <li><span>Cook</span><br>Good at Cooking Pancit Canton</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2017-2018</span><br>Good at making poster (Top 3 in Division School)</li>
+                            <li><span>2020-2026</span><br>Champion in Mobile Legends every year (only in fiesta's)</li>
+                            <li><span>2023</span><br>First time making money (i have a job this year)</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Elementary</span><br>Graduated in Malbago Elementary School</li>
+                            <li><span>Junior High/Senior High</span><br>Graduated in Calape National High School</li>
+                            <li><span>College</span><br>A second year college, a BSIT student</li>
+                        </ul>
+                    </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="services">
+  <div class="container">
+    <h1 class="sub-title">My Services</h1>
+
+    <div class="services-list">
+      <div>
+        <i class="fa-solid fa-code"></i>
+        <h2>Pilot (MLBB)</h2>
+        <p>Can do pilot services in Mobile Legends Bang Bang!</p>
+        <a href="#">Learn more</a>
+      </div>
+      <div>
+                <i class="fa-solid fa-crop"></i>
+                <h2>Pilot (Tig Comfort)</h2>
+                <p>I can comfort you anytime yahayaaaa (1k kada oras)</p>
+                <a href="#">Learn more</a>
+            </div>
+        <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>Pilot (Tig luto)</h2>
+                <p>Kaya taka lutuan anywhere everywhere hahaha (2k kada luto)</p>
+                <a href="#">Learn more</a>
+            </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function opentab(tabname){
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    for(let tablink of tablinks){
+        tablink.classList.remove("active-link");
+    }
+    for(let tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+    }
+
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+</script>
